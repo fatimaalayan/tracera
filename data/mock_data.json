@@ -1,0 +1,20 @@
+{
+  "business_context": {
+    "company": "NovaMart",
+    "report_date": "2026-08-21"
+  },
+  "sales_metrics": {
+    "total_revenue_drop": "27%",
+    "affected_region": "North",
+    "period": "Last 7 Days"
+  },
+  "inventory_status": {
+    "product_id": "Product_X",
+    "stock_level": 0,
+    "status": "Out of Stock"
+  },
+  "customer_complaints": [
+    {"id": 1, "issue": "Product X unavailable"},
+    {"id": 2, "issue": "Cannot find size in North region"}
+  ]
+}

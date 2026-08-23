@@ -1,0 +1,4 @@
+product_id,status,stock_level
+Product_X,Out of Stock,0
+Product_Y,In Stock,150
+Product_Z,In Stock,80

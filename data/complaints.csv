@@ -1,0 +1,4 @@
+complaint_id,product_id,issue,region
+C101,Product_X,Out of stock issue,North
+C102,Product_X,Product unavailable in store,North
+C103,Product_Y,Delayed delivery,South
